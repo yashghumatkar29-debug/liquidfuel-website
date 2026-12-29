@@ -9,3 +9,5 @@ The landing page for the Liquid Fuel ebook (100 traditional Indian drinks).
 - `og.png`: the picture shown when the link is shared.
 
 Every change pushed to the `main` branch is published to liquidfuel.in by Netlify within a minute or two.
+
+To change the site, edit a file on GitHub and commit it to `main`.
